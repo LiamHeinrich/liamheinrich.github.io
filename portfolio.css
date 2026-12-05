@@ -68,3 +68,8 @@ main.home section{scroll-margin-top:1rem}
 @media(max-width:760px){.portfolio-home .home-lead,.two-col{grid-template-columns:1fr}.work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.work-card,.work-card:nth-child(n+4){grid-column:auto;aspect-ratio:1.5}.work-card:last-child:nth-child(odd){grid-column:1 / -1;aspect-ratio:2}}
 @media(max-width:390px){nav{gap:.7rem}.nav-links{gap:.65rem}}
 @media(prefers-reduced-motion:reduce){.work-card img{transition:none}}
+
+/* Keep the subject in frame in the two vertical gallery photos. */
+.hero.portrait-full-frame{width:min(100%,480px);aspect-ratio:auto;max-height:none;margin-inline:auto}
+.portrait-full-frame img{height:auto;object-fit:contain}
+.family-leaf-frame img{object-position:center 5%}
