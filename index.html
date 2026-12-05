@@ -342,6 +342,8 @@
     .c2 img{ object-position:75% 30%;}
     .c3 img{ object-position:center 15%; }
     .c4 img{ object-position:center 50%; }
+    .events-card{ grid-column: 1 / -1; height:clamp(210px,30vw,320px); }
+    .events-card img{ object-position:center 48%; }
 
     /* About / Contact blocks */
     .twoCol{
@@ -585,6 +587,11 @@
             loading="lazy"
             decoding="async" />
           <span>Lifestyle</span>
+        </a>
+        <a class="card events-card" href="events.html" aria-label="Events gallery">
+          <img src="images/events/event-01-480.webp" srcset="images/events/event-01-480.webp 480w, images/events/event-01-900.webp 900w"
+               sizes="(max-width: 1132px) 90vw, 1100px" alt="A full awards banquet room lit in red" loading="lazy" decoding="async">
+          <span>Events</span>
         </a>
 
       </div>
