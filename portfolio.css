@@ -57,7 +57,7 @@ main.home section{scroll-margin-top:1rem}
 .two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
 .panel{padding:clamp(1rem,3vw,1.6rem);background:var(--paper);border:1px solid var(--line);border-radius:16px}
 .contact-stack{display:grid;align-content:start;gap:1rem}
-.contact-shot{width:100%;max-height:290px;aspect-ratio:1.5}.contact-shot img{object-position:center 35%}
+.contact-shot{width:100%;max-height:none;aspect-ratio:auto}.contact-shot img{height:auto;object-fit:contain}
 .booking-form{display:grid;gap:.8rem}
 .booking-form label{display:block;margin-bottom:.2rem;color:var(--muted);font-size:.94rem}
 .booking-form input:not([type=hidden]),.booking-form textarea{width:100%;background:var(--bg);color:var(--ink);border:1px solid #ffffff3d;border-radius:8px;padding:.65rem;font:inherit}
@@ -73,3 +73,6 @@ main.home section{scroll-margin-top:1rem}
 .hero.portrait-full-frame{width:min(100%,480px);aspect-ratio:auto;max-height:none;margin-inline:auto}
 .portrait-full-frame img{height:auto;object-fit:contain}
 .family-leaf-frame img{object-position:center 5%}
+.portrait-cover img{object-position:center top}
+.family-face-frame img{object-position:center 8%}
+.family-seated-frame img{object-position:center 24%}
