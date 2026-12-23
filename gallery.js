@@ -31,3 +31,19 @@ dialog.addEventListener('close', () => {
   full.removeAttribute('src');
   trigger?.focus();
 });
+
+/* Touch-friendly navigation and click-outside dismissal. */
+let startX = 0, startY = 0;
+full.addEventListener('touchstart', event => {
+  const touch = event.changedTouches[0];
+  startX = touch.clientX; startY = touch.clientY;
+}, {passive:true});
+full.addEventListener('touchend', event => {
+  const touch = event.changedTouches[0], dx = touch.clientX-startX, dy = touch.clientY-startY;
+  if (Math.abs(dx)>60 && Math.abs(dx)>Math.abs(dy)*1.5) show(current+(dx<0?1:-1));
+}, {passive:true});
+dialog.addEventListener('click', event => {
+  if (event.target !== dialog) return;
+  const bounds = dialog.getBoundingClientRect();
+  if (event.clientX<bounds.left || event.clientX>bounds.right || event.clientY<bounds.top || event.clientY>bounds.bottom) dialog.close();
+});

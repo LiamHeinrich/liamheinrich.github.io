@@ -76,3 +76,122 @@ main.home section{scroll-margin-top:1rem}
 .portrait-cover img{object-position:center top}
 .family-face-frame img{object-position:center 8%}
 .family-seated-frame img{object-position:center 24%}
+
+/* December 2026: a more client-focused site while retaining the existing visual identity. */
+:root{--max:1240px;--paper:#171515;--accent:#e4b5aa;--button:#633635;--button-hover:#7b4643}
+html{scroll-behavior:smooth}
+header,main,footer{width:min(var(--max),calc(100% - 2.5rem))}
+.site-header{padding-block:1rem}
+.site-header .brand{font-size:.96rem}
+.nav-links{gap:clamp(.65rem,2.4vw,1.5rem)}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px}
+.button{background:var(--button);border-color:#ac726a;color:#fff;min-height:44px;display:inline-flex;align-items:center;justify-content:center;font-weight:500}
+.button:hover{background:var(--button-hover)}
+.button:disabled{cursor:wait;opacity:.65}
+.nav-links .button{padding:.45rem .9rem}
+.skip-link{position:absolute;top:0;left:0;transform:translateY(-150%);background:#fff;color:#111;padding:.75rem 1rem;z-index:5}
+.skip-link:focus{transform:translateY(0)}
+.portfolio-home .home-lead{grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr);gap:clamp(1.6rem,4vw,3.8rem);padding-block:clamp(2rem,4vw,3.4rem) clamp(2.2rem,5vw,4.2rem)}
+.home-lead h1{font-size:clamp(2.65rem,4.5vw,4.35rem);line-height:1.025;margin:.14em 0 .25em;letter-spacing:-.035em}
+.hero-description{font-size:clamp(1.02rem,1.35vw,1.13rem);line-height:1.65}
+.home-lead .lead-shot{aspect-ratio:auto;border-radius:12px}
+.home-lead .lead-shot img{height:auto;width:100%;object-fit:contain}
+.home-lead .service-area{font-size:.9rem;margin-block:1.1rem 0}
+.home-lead .actions{margin-block:1.25rem}
+.section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-bottom:1.45rem}
+.section-heading h2{margin-bottom:0}
+.section-heading>p{max-width:42ch;margin:0}
+.home-section{padding-block:clamp(2rem,4.6vw,4.1rem)}
+.work-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.work-card,.work-card:nth-child(n+4){grid-column:auto;aspect-ratio:1.6;border-radius:12px}
+.work-card .work-label{inset:auto .95rem .8rem;font-size:clamp(.9rem,1.2vw,1rem);line-height:1.25}
+.work-card::after{inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+.service-card{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:1.25rem;gap:.6rem}
+.service-card h3{font-size:1.04rem;line-height:1.35;margin:0}
+.service-card p{margin:0 0 .4rem;font-size:.94rem}
+.quote-link{color:var(--accent);margin-top:auto;text-underline-offset:.22em;display:inline-flex;align-items:center;gap:.35rem;min-height:44px;font-size:.94rem;font-weight:500}
+.about-section{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);align-items:center;gap:clamp(1.4rem,5vw,4rem)}
+.about-shot{aspect-ratio:1;border-radius:12px}
+.about-shot img{height:auto;object-fit:contain}
+.about-copy{max-width:70ch}
+.about-copy p{margin:1rem 0}
+.about-copy .eyebrow{margin:0}
+.testimonials-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin-top:1.35rem}
+.testimonial{margin:0;border:1px solid var(--line);border-radius:12px;background:var(--paper);padding:clamp(1.1rem,2.8vw,1.75rem);display:flex;flex-direction:column;justify-content:space-between;gap:1rem}
+.testimonial blockquote{margin:0;font:400 clamp(1.18rem,2vw,1.42rem)/1.45 Fraunces,Georgia,serif;color:var(--ink)}
+.testimonial figcaption{display:flex;flex-direction:column;line-height:1.45}
+.testimonial figcaption span{font-size:.85rem;color:var(--muted)}
+.contact-section{display:grid;grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr);gap:clamp(1.4rem,4vw,3.8rem);align-items:start}
+.contact-copy{padding-top:.4rem}
+.contact-copy p{max-width:42ch}
+.contact-copy a{overflow-wrap:anywhere;color:var(--accent);text-underline-offset:.2em}
+.muted{color:var(--muted);font-weight:400}
+.small{font-size:.85rem}
+.inquiry-panel{border-radius:12px}
+.booking-form{gap:1rem}
+.form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.booking-form :is(input:not([type=hidden]):not([type=checkbox]),select,textarea){display:block;width:100%;min-width:0;max-width:100%;min-height:46px;background:var(--bg);color:var(--ink);border:1px solid #ffffff3d;border-radius:8px;padding:.7rem;font:inherit;line-height:1.45}
+.booking-form input[type=date]{color-scheme:dark}
+.booking-form input:disabled{opacity:.5}
+.booking-form select:invalid{color:var(--muted)}
+.booking-form :is(input,textarea,select):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.booking-form .check-label{display:flex;gap:.4rem;align-items:center;min-height:44px;margin:0;color:var(--ink)}
+.booking-form .check-label input[type=checkbox]{width:1.1rem;height:1.1rem;padding:0;flex:none;margin:0}
+.booking-form .button{min-width:150px}
+.booking-form p{margin:0}
+.form-status:empty{display:none}
+.form-status:not(:empty){padding:.7rem .85rem;border-radius:8px;border:1px solid var(--line);overflow-wrap:anywhere}
+.form-status[data-state=success]{color:#d6f1df;background:#173221}
+.form-status[data-state=error]{color:#ffd9d6;background:#4b2121}
+.site-footer{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding-block:1.6rem 2rem}
+.site-footer p{margin:.25rem 0 0;font-size:.85rem}
+.footer-links{display:flex;gap:1rem;flex-wrap:wrap}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.2em}
+.back-link{display:inline-flex;align-items:center;color:var(--muted);font-size:.9rem;text-underline-offset:.2em;min-height:44px;margin:0 0 .8rem}
+.intro .button{margin-block:.2rem .6rem}
+.intro h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.08;letter-spacing:-.03em}
+.gallery-cta{display:flex;align-items:center;justify-content:space-between;gap:1rem 1.6rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:2rem}
+.gallery-cta h2,.gallery-cta p{margin:.2rem 0}
+.gallery-cta>div{flex:1 1 300px}
+.related-gallery{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:1.4rem;border-top:1px solid var(--line);padding-top:2rem}
+.related-shot{aspect-ratio:1.75}
+.football-portrait img{object-position:center 13%}
+.sports-feedback .testimonial{max-width:660px}
+dialog .controls button{min-height:44px}
+dialog .controls{align-items:center}
+@media(max-width:1040px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){
+  header,main,footer{width:calc(100% - 2rem)}
+  .portfolio-home .home-lead{grid-template-columns:1fr;gap:1.4rem;padding-block:1.65rem 2.5rem}
+  .home-lead h1{font-size:clamp(2.9rem,7vw,4rem)}
+  .home-lead p{max-width:60ch}
+  .home-lead .service-area{margin-top:.65rem}
+  .work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .work-card,.work-card:nth-child(n+4){grid-column:auto;aspect-ratio:1.55}
+  .section-heading{display:block}
+  .section-heading>p{margin-top:.55rem}
+  .about-section{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1.4rem}
+  .contact-section{grid-template-columns:1fr;gap:1.4rem}
+}
+@media(max-width:560px){
+  .site-header nav{gap:.3rem}
+  .nav-links{width:100%;justify-content:space-between;gap:.4rem;font-size:.85rem}
+  .nav-links .button{padding:.35rem .6rem;white-space:nowrap}
+  .site-header .brand{font-size:.93rem}
+  .home-lead h1{font-size:clamp(2.35rem,9.4vw,3.25rem)}
+  .home-lead .actions{margin-block:.9rem}
+  .work-grid{gap:.7rem}
+  .work-card,.work-card:nth-child(n+4){aspect-ratio:1.3}
+  .work-card .work-label{inset:auto .65rem .65rem;font-size:.84rem}
+  .service-grid,.testimonials-grid,.about-section,.related-gallery{grid-template-columns:1fr}
+  .about-shot{max-width:420px;aspect-ratio:1}
+  .service-card{padding:1rem}
+  .service-card p{margin-bottom:0}
+  .site-footer{flex-direction:column;align-items:flex-start}
+  .form-row{grid-template-columns:1fr}
+  .gallery-cta{align-items:flex-start;flex-direction:column}
+  .gallery-cta>div{flex:auto}
+}
+@media(max-width:350px){.nav-links{flex-wrap:wrap;justify-content:flex-start}.work-grid{grid-template-columns:1fr}.work-card,.work-card:nth-child(n+4){aspect-ratio:1.5}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
