@@ -91,7 +91,7 @@ header,main,footer{width:min(var(--max),calc(100% - 2.5rem))}
 .nav-links .button{padding:.45rem .9rem}
 .skip-link{position:absolute;top:0;left:0;transform:translateY(-150%);background:#fff;color:#111;padding:.75rem 1rem;z-index:5}
 .skip-link:focus{transform:translateY(0)}
-.portfolio-home .home-lead{grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr);gap:clamp(1.6rem,4vw,3.8rem);padding-block:clamp(2rem,4vw,3.4rem) clamp(2.2rem,5vw,4.2rem)}
+.portfolio-home .home-lead{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(1.6rem,3.5vw,3.4rem);padding-block:clamp(2rem,4vw,3.4rem) clamp(2.2rem,5vw,4.2rem)}
 .home-lead h1{font-size:clamp(2.65rem,4.5vw,4.35rem);line-height:1.025;margin:.14em 0 .25em;letter-spacing:-.035em}
 .hero-description{font-size:clamp(1.02rem,1.35vw,1.13rem);line-height:1.65}
 .home-lead .lead-shot{aspect-ratio:auto;border-radius:12px}
@@ -161,6 +161,15 @@ header,main,footer{width:min(var(--max),calc(100% - 2.5rem))}
 dialog .controls button{min-height:44px}
 dialog .controls{align-items:center}
 @media(max-width:1040px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Keep the desktop hero readable in tablet windows and mobile browsers requesting desktop sites. */
+@media(min-width:861px){
+  .portfolio-home .home-lead{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+}
+@media(min-width:861px) and (max-width:1024px){
+  .portfolio-home .home-lead{grid-template-columns:minmax(0,1fr);gap:1.4rem;padding-block:2rem 2.5rem}
+  .home-lead p{max-width:60ch}
+  .home-lead .service-area{margin-top:.65rem}
+}
 @media(max-width:860px){
   header,main,footer{width:calc(100% - 2rem)}
   .portfolio-home .home-lead{grid-template-columns:1fr;gap:1.4rem;padding-block:1.65rem 2.5rem}
